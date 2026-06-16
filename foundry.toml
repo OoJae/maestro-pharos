@@ -1,0 +1,22 @@
+[profile.default]
+src = "src"
+out = "out"
+libs = ["lib"]
+test = "test"
+script = "script"
+solc = "0.8.24"
+optimizer = true
+optimizer_runs = 200
+# "cancun" matches solc 0.8.24's default and is required by OpenZeppelin v5.6 (uses mcopy).
+# Pharos Atlantic is a modern L1 and is expected to support it. If an on-chain deploy ever
+# reverts with an opcode error, downgrade here (and pin OZ to a pre-mcopy release) to "shanghai".
+evm_version = "cancun"
+remappings = ["@openzeppelin/=lib/openzeppelin-contracts/"]
+
+[fmt]
+line_length = 120
+tab_width = 4
+bracket_spacing = false
+int_types = "long"
+
+# See more config options https://github.com/foundry-rs/foundry/blob/master/crates/config/README.md#all-options

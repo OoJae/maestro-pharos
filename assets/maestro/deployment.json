@@ -1,0 +1,12 @@
+{
+  "contract": "Maestro",
+  "chainId": 688689,
+  "network": "atlantic-testnet",
+  "address": "0x7f82199d0Eb721378275ffC8645dFADEe43F6Dd9",
+  "txHash": "0xd53895d610c266205dbaa5b8c96e6868cbbe04e527f257b0d019d1c867f5f6e8",
+  "deployedAt": "2026-06-16T20:30:54Z",
+  "deployedAtBlock": 24339853,
+  "verified": true,
+  "explorer": "https://atlantic.pharosscan.xyz/address/0x7f82199d0Eb721378275ffC8645dFADEe43F6Dd9",
+  "compiler": {"solc": "0.8.24", "optimizer": true, "runs": 200, "evmVersion": "cancun"}
+}
