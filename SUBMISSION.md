@@ -63,7 +63,7 @@ Status: **29/29 tests green, deployed + verified on Atlantic, packaged as Pharos
   pre-funded recurring mandates: deposit once, pay a fixed amount per period until you cancel, with risk
   bounded by the deposit. Recurring agent payments on Pharos.
 - **Is this an AI Agent?** No (it's a Skill; the agent is Phase 2).
-- **Repo:** (push, then paste URL)
+- **Repo:** https://github.com/OoJae/maestro-pharos (public)
 - **Deployed + verified:** Maestro `0x7f82199d0Eb721378275ffC8645dFADEe43F6Dd9` (Atlantic, chain 688689)
 - **Capabilities:** createMandate, topUp, pullPayment, cancelMandate, getMandate/streamBalance/amountDue/nextPullTime
 - **Why it wins:** highest-novelty primitive of the set — recurring agent payments are genuinely
