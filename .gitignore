@@ -31,3 +31,6 @@ account.json
 
 # Foundry lock
 foundry.lock
+
+# Internal pre-submission notes (not public-facing)
+SUBMISSION.md
